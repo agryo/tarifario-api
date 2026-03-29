@@ -1,0 +1,23 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.tarifario360:tarifario-api >-------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.9.0:list (default-cli) @ tarifario-api ---
+[INFO] 
+[INFO] The following files have been resolved:
+[INFO]    org.springframework.boot:spring-boot-starter-data-mongodb:jar:4.0.5:compile -- module spring.boot.starter.data.mongodb [auto]
+[INFO]    org.springframework.boot:spring-boot-starter-webmvc:jar:4.0.5:compile -- module spring.boot.starter.webmvc [auto]
+[INFO]    org.springframework.boot:spring-boot-devtools:jar:4.0.5:runtime (optional) -- module spring.boot.devtools [auto]
+[INFO]    org.projectlombok:lombok:jar:1.18.44:compile (optional) -- module lombok
+[INFO]    org.springframework.boot:spring-boot-starter-data-mongodb-test:jar:4.0.5:test -- module spring.boot.starter.data.mongodb.test [auto]
+[INFO]    org.springframework.boot:spring-boot-starter-webmvc-test:jar:4.0.5:test -- module spring.boot.starter.webmvc.test [auto]
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.224 s
+[INFO] Finished at: 2026-03-29T00:49:23-03:00
+[INFO] ------------------------------------------------------------------------
